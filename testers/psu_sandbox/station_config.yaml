@@ -1,0 +1,7 @@
+psu:
+  host: 192.168.1.198
+  port: 18190
+  local_port: 18190
+  settings:
+    volts: 24.0
+    amps: 1.0

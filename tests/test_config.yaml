@@ -1,0 +1,3 @@
+probe_timeout_s: 2.0
+v_tolerance: 0.05
+i_tolerance: 0.05
